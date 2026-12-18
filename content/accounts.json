@@ -11,7 +11,7 @@
           "loading_label": "Starting sync…",
           "modal": {
             "title": "Send to Customer.io",
-            "description": "Sends the selected customers to Customer.io with their current details. Customers who are already there are updated, never duplicated.",
+            "description": "Customers already in Customer.io are updated, not duplicated.",
             "submit_label": "Send"
           }
         }
@@ -24,8 +24,7 @@
           "id": "send-customer",
           "label": "Send to Customer.io",
           "function": "send-customer",
-          "loading_label": "Sending…",
-          "hint": "Sends this customer's current details to Customer.io now"
+          "loading_label": "Sending…"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "label": "Connection",
-  "description": "Connect your Customer.io workspace. Find the Site ID and API key in Customer.io under Account Settings → API Credentials → Track API keys.",
+  "description": "Find the Site ID and API key in Customer.io → Account Settings → API Credentials → Track API keys.",
   "fields": [
     {
       "id": "site_id",
@@ -20,7 +20,7 @@
       "id": "region",
       "label": "Data center",
       "type": "select",
-      "description": "Found automatically from your keys.",
+      "description": "Detected from your keys",
       "options": [
         {
           "value": "us",
@@ -41,13 +41,13 @@
       "type": "action",
       "function": "test-connection",
       "loading_label": "Testing…",
-      "hint": "Checks the saved Site ID and API key with Customer.io"
+      "hint": "Checks the saved Site ID and API key"
     },
     {
       "id": "enabled",
       "label": "Send data to Customer.io",
       "type": "toggle",
-      "description": "While this is on, customers and their order, shipment, cart and subscription events are sent to your workspace as they happen.",
+      "description": "Customers and their order, shipment, cart and subscription events are sent as they happen",
       "default": false
     }
   ],
@@ -57,10 +57,9 @@
       "label": "Sync existing customers",
       "function": "sync-customers",
       "loading_label": "Starting sync…",
-      "hint": "Sends every customer of this store to Customer.io",
       "modal": {
         "title": "Sync existing customers",
-        "description": "Sends every customer of this store to Customer.io as a person, with their current details. Customers who are already there are updated, never duplicated, and nobody's subscription status is changed. New and changed customers are sent automatically, so you only need this once.",
+        "description": "Customers already in Customer.io are updated, not duplicated, and subscription statuses don't change. New and changed customers are sent automatically, so you only need this once.",
         "submit_label": "Start sync"
       }
     }
